@@ -1,0 +1,693 @@
+html {
+  box-sizing: border-box;
+}
+
+@font-face {
+  font-family: Poppins-Regular;
+  src: url(fonts/Poppins-Regular.otf);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+
+body {
+  background: url(./bg.jpg);
+  height: 100vh;
+}
+
+.bold {
+  font-weight: 800;
+  color: lightseagreen;
+}
+
+
+#nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  width: 95%;
+  border-radius: 10px;
+  backdrop-filter: blur(10px);
+  padding: 0.7rem 0.2rem;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+#header {
+  text-indent: 5px;
+  color: white;
+  transition: color 0.3s ease-in-out, text-indent 0.2s ease-in-out;
+  cursor: pointer;
+}
+
+#header:hover {
+  color: lightseagreen;
+  text-indent: 10px;
+}
+
+#nav ul {
+  display: flex;
+  list-style: none;
+}
+
+
+
+#navbar {
+  margin-top: 1rem;
+  width: 100%;
+  position: fixed;
+  display: flex;
+  justify-content: center;
+}
+
+#nav ul>li {
+  padding: 0 0.2rem;
+}
+
+#nav a {
+  text-decoration: none;
+  color: white;
+  padding: 0 0.5rem;
+  transition: padding 0.1s ease-in-out, font-weight 0.2s ease-in-out, color 0.1s ease-in-out, box-shadow 0.1s ease-in-out;
+}
+
+#nav a:hover {
+  background: linear-gradient(to right, white, lightseagreen);
+  color: black;
+  padding: 0.4rem 0.5rem;
+  border-radius: 5px;
+  font-weight: 700;
+  box-shadow: 0 0 10px 1px lightseagreen;
+}
+
+
+#nav ul {
+  margin: 0 0.3;
+}
+
+hr {
+  display: none;
+}
+
+
+#sidebar {
+  text-align: center;
+  width: 60%;
+  min-height: 25%;
+  gap: 15px;
+  flex-direction: column;
+  background-color: red;
+  margin-left: 2%;
+  border-radius: 10px;
+  display: flex;
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(10px);
+  display: flex;
+  transition: width 0.2s ease-in-out;
+  justify-content: center;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+#sidebar:hover {
+  width: 95%;
+}
+
+
+#sidebar a {
+  font-size: 20px;
+  text-decoration: none;
+  color: whitesmoke;
+  transition: text-indent 0.1s ease-in-out;
+}
+
+#sidebar a:hover {
+  text-indent: 20px;
+}
+
+#sidebar hr {
+  width: 90%;
+  border: none;
+  background-color: white;
+  height: 1px;
+  margin: 0 auto;
+}
+
+
+#main {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  padding-top: 100px;
+  align-items: center;
+  gap: 2rem;
+}
+
+#sidebar header {
+  display: none;
+}
+
+
+@media only screen and (min-width:700px) {
+  #main {
+    flex-direction: row;
+    margin: 0%;
+    padding: 0;
+  }
+
+  #heart {
+    display: inline !important;
+    position: fixed !important;
+  }
+
+
+
+  #sidebar header {
+    display: inline;
+  }
+
+  #sidebar h1 {
+    margin-top: -9rem;
+    font-size: 40px !important;
+  }
+
+  #mainsec {
+    transition: none !important;
+    border-radius: 10px 10px 0 0;
+  }
+
+
+
+  #mainsec {
+    padding: 0 !important;
+  }
+
+
+  #mainsec {
+    min-height: fit-content !important;
+    margin-left: 30%;
+    width: 69% !important;
+    margin-top: 6000px;
+  }
+
+
+
+  #navbar {
+    z-index: 999 !important;
+  }
+
+
+
+  #sidebar {
+    margin-bottom: 35%;
+    width: 25%;
+    height: 70%;
+    transition: height 0.1s ease-in-out;
+    z-index: 999 !important;
+    position: fixed;
+  }
+
+  #main {
+    height: 1000px;
+    width: 100%;
+  }
+
+
+
+  #sidebar:hover {
+    width: 25%;
+    height: 75%;
+  }
+}
+
+
+/* FOR DESKTOP */
+
+@media only screen and (min-width:1200px) {
+  #main {
+    flex-direction: row;
+    margin: 0%;
+    padding: 0;
+  }
+
+  #sidebar header {
+    display: inline;
+  }
+
+  #sidebar h1 {
+    margin-top: -9rem;
+    font-size: 40px !important;
+  }
+
+  #mainsec {
+    transition: none !important;
+    border-radius: 10px 10px 0 0;
+  }
+
+
+
+  #mainsec {
+    padding: 0 !important;
+  }
+ 
+
+  #mainsec {
+    height: fit-content !important;
+    margin-left: 30%;
+    width: 69% !important;
+    margin-top: 5500px;
+  }
+
+
+
+  #navbar {
+    z-index: 999 !important;
+  }
+
+
+
+  #sidebar {
+    margin-bottom: 23%;
+    width: 25%;
+    height: 70%;
+    transition: height 0.1s ease-in-out;
+    z-index: 999 !important;
+    position: fixed;
+  }
+
+  #main {
+    height: 1000px;
+    width: 100%;
+  }
+
+  #heart {
+    display: none !important;
+  }
+
+
+  #sidebar:hover {
+    width: 25%;
+    height: 75%;
+  }
+
+  .projectsdiv {
+    width:50%;
+    margin:0 auto;
+  }
+}
+
+/* FOR DESKTOP */
+
+
+
+
+@media only screen and (max-width:695px){
+  #sidebar{
+    position: fixed;
+  }
+
+  #mainsec{
+    margin-top: 40vw;
+  }
+}
+
+
+
+#mainsec {
+  width: 100%;
+  height: fit-content;
+  padding-bottom: 10px;
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(30px);
+  transition: margin-top 0.2s ease-in-out;
+}
+
+
+#naming {
+  color: white;
+  font-family: Poppins-Regular;
+  font-size: 35px;
+  text-align: center;
+}
+
+.namingcap {
+  color: white;
+  text-align: center;
+  color: lightpink;
+  font-family: Poppins-Regular;
+  font-style: italic;
+}
+
+#namingimg {
+  height: 150px;
+  border-radius: 100%;
+  width: 160px;
+  object-fit: cover;
+  animation: fadeinout 1s ease-in-out infinite;
+  box-shadow: 0 0 20px 0px white;
+}
+
+#namingimg:hover {
+  box-shadow: 0 0 10px 10px white;
+}
+
+#naming {
+  transition: padding 0.1s ease-in-out,font-size 0.1s ease-in-out;
+}
+
+#naming:hover {
+  padding:20px 0;
+  font-size:40px;
+}
+
+.namingdiv {
+  text-align: center;
+  margin-top: 25%;
+}
+
+@keyframes fadeinout {
+
+  0%,
+  100% {
+    opacity: 0;
+  }
+
+  50% {
+    opacity: 1;
+  }
+}
+
+.projects {
+  margin-top: 50%;
+}
+
+.projects h1 {
+  color: white;
+  text-align: center;
+  font-family: Poppins-Regular;
+  font-size: 40px;
+  animation: colors 8s ease infinite;
+}
+
+
+
+@keyframes colors {
+  0%{color:lightblue;letter-spacing:0px;}
+  10%{color:lightcoral;letter-spacing:5px;margin:0px 0}
+  20%{color:lightgreen;letter-spacing:10px;}
+  30%{color:lightseagreen;letter-spacing:2px;}
+  40%{color:cyan;letter-spacing:4px;}
+  50%{color:lightblue;letter-spacing:9px;}
+  60%{color:lightcoral;letter-spacing:0px;}
+  70%{color:lightgreen;letter-spacing:5px;}
+  80%{color:lightseagreen;letter-spacing:0px;}
+  90%{color:darkred;letter-spacing:2px;}
+  100%{color:lightskyblue;letter-spacing:7px;}
+}
+
+.projectsdiv {
+  text-align: center;
+  margin-top: 15%;
+}
+
+.projectsdiv img {
+  height: 500px;
+  width: 400px;
+  object-fit: cover;
+  border-radius: 20px;
+  margin: 5% 0;
+  transition:transform 1s ease-in;
+}
+
+
+.projectsdiv img:hover {
+  transform:scale(1.1);
+}
+
+.projectsdiv img:nth-of-type(1) {
+  animation: borderfade1 2s ease-in-out infinite;
+}
+
+.projectsdiv img:nth-of-type(2) {
+  animation: borderfade2 2s ease-in-out infinite;
+}
+
+.projectsdiv img:nth-of-type(3) {
+  animation: borderfade3 2s ease-in-out infinite;
+}
+
+.projectsdiv img:nth-of-type(4) {
+  animation: borderfade4 2s ease-in-out infinite;
+}
+
+.projectsdiv img:nth-of-type(5) {
+  height: 480px !important;
+  animation: borderfade5 2s ease-in-out infinite;
+}
+
+.projectsdiv img:nth-of-type(6) {
+  animation: borderfade6 2s ease-in-out infinite;
+}
+
+.projectsdiv img:nth-of-type(7) {
+  animation: borderfade7 2s ease-in-out infinite;
+}
+
+.projectsdiv img:nth-of-type(8) {
+  animation: borderfade8 2s ease-in-out infinite;
+}
+
+.projectsdiv img:nth-of-type(9) {
+  height: 465px;
+  animation: borderfade9 2s ease-in-out infinite;
+}
+
+@keyframes borderfade1 {
+
+  0%,
+  100% {
+    box-shadow: 0 5px 5px 0 darkred;
+  }
+
+  50% {
+    box-shadow: 0 0 20px 5px darkred
+  }
+}
+
+
+@keyframes borderfade2 {
+
+  0%,
+  100% {
+    box-shadow: 0 5px 5px 0 grey;
+  }
+
+  50% {
+    box-shadow: 0 0 20px 5px grey
+  }
+}
+
+@keyframes borderfade3 {
+
+  0%,
+  100% {
+    box-shadow: 0 5px 5px 0 midnightblue;
+  }
+
+  50% {
+    box-shadow: 0 0 20px 5px midnightblue
+  }
+}
+
+@keyframes borderfade4 {
+
+  0%,
+  100% {
+    box-shadow: 0 5px 5px 0 black;
+  }
+
+  50% {
+    box-shadow: 0 0 20px 5px black
+  }
+}
+
+@keyframes borderfade5 {
+
+  0%,
+  100% {
+    box-shadow: 0 5px 5px 0 #232946;
+  }
+
+  50% {
+    box-shadow: 0 0 20px 5px #232946
+  }
+}
+
+@keyframes borderfade6 {
+
+  0%,
+  100% {
+    box-shadow: 0 5px 5px 0 black;
+  }
+
+  50% {
+    box-shadow: 0 0 20px 5px black
+  }
+}
+
+@keyframes borderfade7 {
+
+  0%,
+  100% {
+    box-shadow: 0 5px 5px 0 #212121;
+  }
+
+  50% {
+    box-shadow: 0 0 20px 5px #212121
+  }
+}
+
+@keyframes borderfade8 {
+
+  0%,
+  100% {
+    box-shadow: 0 5px 5px 0 white;
+  }
+
+  50% {
+    box-shadow: 0 0 20px 5px white
+  }
+}
+
+@keyframes borderfade9 {
+
+  0%,
+  100% {
+    box-shadow: 0 5px 5px 0 #0F0E17;
+  }
+
+  50% {
+    box-shadow: 0 0 20px 5px #0F0E17
+  }
+}
+
+.hiremediv {
+  padding: 20px 0;
+  width: 100%;
+  margin-top: 10%;
+}
+
+.hiremediv img {
+  height: 60px;
+  display: block;
+  margin: 10px 0;
+}
+
+
+marquee {
+  width: 100%;
+}
+
+.hiremediv a {
+  color: white;
+  text-decoration: none;
+  display: block;
+  font-size: 30px;
+  text-align: center;
+  font-family: Poppins-Regular;
+  background-color: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(4px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  width: 40%;
+  border-radius: 10px;
+  margin: 0 auto;
+  transition: box-shadow 0.1s ease-in-out, font-size 0.1s ease-in-out, letter-spacing 0.1s ease-in-out, width 0.1s ease-in-out;
+}
+
+.hiremediv a:hover {
+  background: linear-gradient(to right, #B05F2C, gold);
+  letter-spacing: 3px;
+  width: 50%;
+}
+
+#heart {
+  height: 400px;
+  position: absolute;
+  z-index: -1;
+  left: 40%;
+  top: 20dvh;
+  display: none;
+}
+
+#externals a  {
+  text-decoration: none;
+}
+
+#externals{
+  text-align:center;
+  margin-top: 1%;
+}
+
+#externals img {
+  height: 50px;
+}
+
+
+#externals a:nth-of-type(2) {
+  transition: margin 0.1s ease-in-out;
+}
+
+#externals a:nth-of-type(2):hover {
+  margin:0 30px;
+}
+#externals a:nth-of-type(1) {
+  transition: margin 0.1s ease-in-out;
+}
+
+
+#externals a:nth-of-type(1):hover {
+  margin:0 30px;
+}
+#externals a:nth-of-type(3) {
+  transition: margin 0.1s ease-in-out;
+}
+
+#externals a:nth-of-type(3):hover {
+  margin:0 30px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
